@@ -1,66 +1,89 @@
-# 32-bit Low Power ALU – RTL to GDSII
+32-bit Low Power ALU – RTL to GDSII
 
-## Project Overview
+Project Overview
 
 This project focuses on the design and implementation of a 32-bit Low Power Arithmetic Logic Unit (ALU) using Verilog HDL and open-source VLSI tools.
 
-The project aims to explore the RTL-to-GDSII implementation flow using the SkyWater 130nm (Sky130HD) standard cell library.
+The project explores RTL design, functional verification, synthesis, and the RTL-to-GDSII physical design flow using the SkyWater 130nm (Sky130HD) standard cell library.
 
-## Design Modules
+Design Architecture
 
-The ALU design is organized into the following Verilog modules:
+The ALU is divided into the following functional modules:
 
-- `alu_top.v` – Top-level ALU module
-- `alu_arithmetic.v` – Arithmetic operations
-- `alu_logic.v` – Logical operations
-- `alu_comparator.v` – Comparison operations
-- `alu_shifter.v` – Shift operations
+- "alu_top.v" – Top-level ALU module
+- "alu_arithmetic.v" – Arithmetic operations
+- "alu_logic.v" – Logical operations
+- "alu_comparator.v" – Comparison operations
+- "alu_shifter.v" – Shift operations
+- "alu_top_baseline.v" – Baseline ALU implementation for comparison
 
-## Tools and Technologies
+Tools and Technologies
 
 - Verilog HDL
+- Icarus Verilog – Functional simulation
+- GTKWave – Waveform analysis
 - Yosys – RTL synthesis
 - OpenROAD – Physical design
 - OpenROAD-flow-scripts
 - Sky130HD PDK
-- Ubuntu Linux (WSL2)
+- Ubuntu 24.04 LTS (WSL2)
 
-## Design Configuration
+Project Features
 
-- Design Name: 32-bit Low Power ALU
-- Hardware Description Language: Verilog
-- Target Platform: Sky130HD
-- Implementation Flow: RTL to GDSII
+- 32-bit ALU architecture
+- Arithmetic and logical operations
+- Comparison and shift operations
+- Modular RTL design
+- Functional testbenches
+- VCD waveform generation
+- Baseline and optimized design comparison
+- Synthesis report analysis
+- Low-power design exploration
 
-## Project Directory Structure
+RTL-to-GDSII Flow
 
-```text
-low_power_alu/
-├── alu_top.v
-├── alu_arithmetic.v
-├── alu_logic.v
-├── alu_comparator.v
-├── alu_shifter.v
-├── config.mk
-└── constraint.sdc
-```
-
-## Implementation Flow
+The project targets the following implementation flow:
 
 1. RTL Design
-2. RTL Synthesis
-3. Floorplanning
-4. Power Planning
-5. Placement
-6. Clock Tree Synthesis
-7. Routing
-8. GDSII Generation
+2. Functional Verification
+3. RTL Synthesis
+4. Floorplanning
+5. Power Planning
+6. Placement
+7. Clock Tree Synthesis
+8. Routing
+9. GDSII Generation
 
-## Project Objective
+Repository Structure
 
-To gain practical experience in digital VLSI design, low-power design concepts, RTL synthesis, and physical design implementation using open-source EDA tools.
+low_power_alu/
+│
+├── rtl/
+│   ├── alu_top.v
+│   ├── alu_arithmetic.v
+│   ├── alu_logic.v
+│   ├── alu_comparator.v
+│   ├── alu_shifter.v
+│   └── alu_top_baseline.v
+│
+├── tb/
+│   └── Verilog testbenches
+│
+├── sim/
+│   └── VCD waveform files
+│
+├── reports/
+│   └── Synthesis and analysis reports
+│
+├── config.mk
+├── constraint.sdc
+└── README.md
 
-## Author
+Project Objective
+
+To gain practical experience in digital VLSI design, low-power design concepts, functional verification, RTL synthesis, and physical design implementation using open-source EDA tools.
+
+Author
 
 Dilip Reddy
 
