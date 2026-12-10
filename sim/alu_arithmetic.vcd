@@ -1,0 +1,62 @@
+$date
+	Tue Dec  8 05:24:09 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module alu_arithmetic_tb $end
+$var wire 32 ! RESULT [31:0] $end
+$var reg 32 " A [31:0] $end
+$var reg 32 # B [31:0] $end
+$var reg 1 $ SUB $end
+$scope module DUT $end
+$var wire 32 % A [31:0] $end
+$var wire 32 & B [31:0] $end
+$var wire 1 $ SUB $end
+$var wire 32 ' RESULT [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1111 '
+b101 &
+b1010 %
+0$
+b101 #
+b1010 "
+b1111 !
+$end
+#10000
+b101 !
+b101 '
+1$
+#20000
+b0 !
+b0 '
+0$
+b0 #
+b0 &
+b0 "
+b0 %
+#30000
+b1010 !
+b1010 '
+1$
+b1010 "
+b1010 %
+#40000
+b0 !
+b0 '
+0$
+b1 #
+b1 &
+b11111111111111111111111111111111 "
+b11111111111111111111111111111111 %
+#50000

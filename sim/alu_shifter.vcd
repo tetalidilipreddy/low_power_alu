@@ -1,0 +1,49 @@
+$date
+	Tue Dec  8 05:43:32 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module alu_shifter_tb $end
+$var wire 32 ! RESULT [31:0] $end
+$var reg 32 " A [31:0] $end
+$var reg 5 # SHAMT [4:0] $end
+$var reg 2 $ SHIFT_SEL [1:0] $end
+$scope module DUT $end
+$var wire 32 % A [31:0] $end
+$var wire 5 & SHAMT [4:0] $end
+$var wire 2 ' SHIFT_SEL [1:0] $end
+$var reg 32 ( RESULT [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b111100 (
+b0 '
+b10 &
+b1111 %
+b0 $
+b10 #
+b1111 "
+b111100 !
+$end
+#10000
+b11 !
+b11 (
+b1 $
+b1 '
+#20000
+b11100000000000000000000000000000 !
+b11100000000000000000000000000000 (
+b10 $
+b10 '
+b10000000000000000000000000000000 "
+b10000000000000000000000000000000 %
+#30000
