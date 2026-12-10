@@ -1,0 +1,7 @@
+SYNTHESIS COMPARISON
+Baseline cells: 1650
+Optimized cells: 1891
+Cell-count increase: 14.61%
+Baseline bit transitions: 2209
+Optimized bit transitions: 1247
+RTL transition reduction: 43.55%

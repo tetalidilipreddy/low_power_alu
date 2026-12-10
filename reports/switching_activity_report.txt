@@ -1,0 +1,13 @@
+
+SWITCHING ACTIVITY REPORT
+-------------------------
+
+BASELINE
+Signals: 38
+Bit transitions: 2209
+
+OPTIMIZED
+Signals: 38
+Bit transitions: 1247
+
+Transition reduction: 43.55%
